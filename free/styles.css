@@ -91,8 +91,11 @@ body {
 }
 
 .logo-img {
+    display: block;
+    width: 100%;
     max-width: 180px;
-    margin-bottom: 20px;
+    height: auto;
+    margin: 0 auto 20px;
     animation: fadeInDown 0.8s ease-out;
 }
 
@@ -409,7 +412,8 @@ input[type="email"]:focus {
 
 /* Responsive */
 @media (max-width: 768px) {
-    .container { padding: 30px 20px; margin: 20px 10px; }
+    body { align-items: stretch; }
+    .container { padding: 28px 16px; margin: 0; border-radius: 0; min-height: 100vh; min-height: 100dvh; border-left: none; border-right: none; }
     .form-grid { grid-template-columns: 1fr; }
     h2 { font-size: 1.8rem; }
 }
